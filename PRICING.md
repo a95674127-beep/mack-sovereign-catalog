@@ -12,7 +12,7 @@ Prices below are the publisher's offer tiers. They are not appraisals, and this 
 | Catalog ID | Product | Tier 1 (Developer / Single Node) | Tier 2 (Enterprise / Facility) | Tier 3 (Government / Enclave) |
 | :--- | :--- | :--- | :--- | :--- |
 | **MACK-01** | Aegis-Seal cryptographic sealing engine | $2,500 per seat (perpetual) | $25,000 / yr (air-gapped CI/CD) | $50,000 / yr (mission-critical deployment) |
-| **MACK-02** | AI Infinity Force One sovereign vault and detonation matrix | $5,000 / node | $75,000 / yr (12-lane SOC appliance) | $150,000 / yr (tactical edge enclave) |
+| **MACK-02** | AI Infinity Force One sovereign vault and detonation matrix | $19,900 / node | $75,000 / yr (12-lane SOC appliance) | $150,000 / yr (tactical edge enclave) |
 | **MACK-04** | Gen 2 MACK-Stack sovereign runtime substrate | $10,000 / cluster | $100,000 / yr (36-lane enclave substrate) | $250,000 / yr (sovereign cloud architecture) |
 | **MACK-05** | SF-ITES smart-flow critical infrastructure controller | $1,500 / pump (controller and telemetry contract) | $60,000 / yr (municipal fleet, 50 wells) | $120,000 / yr (grid integration) |
 
